@@ -51,6 +51,13 @@ a{color:inherit}
 .reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 24px 18px;font-size:13px;color:#d8d4cc;background:linear-gradient(transparent,rgba(0,0,0,.72));display:flex;justify-content:space-between;gap:16px}
 .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
 .strip .shot{aspect-ratio:16/9}
+.vids{display:grid;grid-template-columns:repeat(6,1fr);gap:22px 16px;margin-top:22px}
+.vids figure{margin:0;grid-column:span 2}
+.vids figure:nth-child(-n+2){grid-column:span 3}
+.vids video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:14px;border:1px solid var(--line);background:#02040a}
+.vids figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:10px;font-size:14px;color:var(--soft)}
+.vids figcaption b{font-weight:600;color:#e9e5dc}
+.vids figcaption>span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .pieces{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:26px;align-items:center}
 .pieces .kicker{margin-right:8px}
 .pieces span:not(.kicker){font-size:13.5px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
@@ -197,6 +204,8 @@ html[lang=en] [data-es]{display:none!important}
   .two{grid-template-columns:1fr;gap:44px}
   .three{grid-template-columns:1fr;gap:36px}
   .strip{grid-template-columns:1fr 1fr}
+  .vids{grid-template-columns:1fr}
+  .vids figure,.vids figure:nth-child(-n+2){grid-column:auto}
   .clinks{grid-template-columns:1fr 1fr}
 }
 @media (max-width:600px){
@@ -270,6 +279,13 @@ html[lang=en] [data-es]{display:none!important}
     <figure class="shot"><img src="assets/reel-2025-101.jpg" width="900" height="506" loading="lazy" alt="Fotograma del reel de cinefotografía: fotograma de la serie Ana"></figure>
     <figure class="shot"><img src="assets/reel-2025-129.jpg" width="900" height="506" loading="lazy" alt="Fotograma del reel de cinefotografía: guitarrista sobre un risco"></figure>
   </div>
+  <div class="vids rv">
+    <figure><video controls playsinline preload="none" poster="assets/live-al-son.jpg"><source src="assets/live-al-son.mp4" type="video/mp4"></video><figcaption><b>«Al Son Son Son»</b><span><span data-es>Videoclip</span><span data-en>Music video</span></span></figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="assets/live-fisherman.jpg"><source src="assets/live-fisherman.mp4" type="video/mp4"></video><figcaption><b>Fisherman</b><span><span data-es>Malta</span><span data-en>Malta</span></span></figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="assets/live-contemplation.jpg"><source src="assets/live-contemplation.mp4" type="video/mp4"></video><figcaption><b>Contemplation</b><span><span data-es>Malta</span><span data-en>Malta</span></span></figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="assets/live-cinepolis.jpg"><source src="assets/live-cinepolis.mp4" type="video/mp4"></video><figcaption><b>Cinépolis</b><span><span data-es>Publicidad</span><span data-en>Commercial</span></span></figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="assets/live-menos-barba.jpg"><source src="assets/live-menos-barba.mp4" type="video/mp4"></video><figcaption><b>Menos barba, más rock</b><span><span data-es>Publicidad</span><span data-en>Commercial</span></span></figcaption></figure>
+  </div>
 
   <div class="stats rv">
     <div><b>25</b><span data-es>años en cine, series y publicidad</span><span data-en>years in film, series and commercials</span></div>
@@ -310,7 +326,7 @@ html[lang=en] [data-es]{display:none!important}
       <li>Gold Award · <span data-es>Mejor Cinematografía</span><span data-en>Best Cinematography</span><small>International Gold Awards, 2023 · «Metanoia-Mexico»</small></li>
       <li>Silver Award · <span data-es>Cinematografía</span><span data-en>Cinematography</span><small>Milan Gold Awards, 2023 · «Metanoia-Mexico»</small></li></ul></div>
     <div><h3 data-es>Formación</h3><h3 data-en>Education</h3><ul>
-      <li><span data-es>Máster en Inteligencia Artificial Aplicada</span><span data-en>Master's in Applied Artificial Intelligence</span><small>Instituto Europeo de Posgrado, Madrid · <span data-es>en curso</span><span data-en>in progress</span></small></li>
+      <li><span data-es>Máster en Inteligencia Artificial Aplicada</span><span data-en>Master's in Applied Artificial Intelligence</span><small>Instituto Europeo de Posgrado, Madrid</small></li>
       <li><span data-es>Máster en Cinematografía</span><span data-en>Master's in Cinematography</span><small>ESCAC, Barcelona · 2004–2005</small></li></ul></div>
     <div><h3 data-es>Videoclips y marca</h3><h3 data-en>Music videos and brands</h3><ul>
       <li>«Al Son Son Son»<small>2026 · 4K</small></li>
@@ -665,6 +681,8 @@ html[lang=en] [data-es]{display:none!important}
   els.forEach(function(e){io.observe(e)});
   setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},2500);
 })();
+
+document.addEventListener('play',function(e){document.querySelectorAll('video').forEach(function(v){if(v!==e.target&&!v.muted)v.pause()})},true);
 </script>
 </body>
 </html>

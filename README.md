@@ -6,7 +6,7 @@
 
 ### → [Ver el portafolio y los reels](https://fdelcampodp-afk.github.io)
 
-Dos reels: **cinefotografía · live action 2025** y **Reel IA 2026**.
+Dos reels: **cinefotografía · live action** y **Reel IA 2026**.
 
 [![Reel IA 2026](assets/reel-ia-poster.jpg)](https://fdelcampodp-afk.github.io/#reel)
 

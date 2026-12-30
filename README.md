@@ -24,14 +24,14 @@ El estudio que fundé para llevar tecnología propia al trabajo de producción: 
 ## En cifras
 
 - **Trayectoria:** 44 créditos en IMDb, 2 premios internacionales de cinematografía.
-- **Suite FTNA:** 19 países, 10 idiomas, 124 000 líneas de Python propio, 32 generadores de documentos.
+- **Suite FTNA:** 19 países, 10 idiomas, 124 000 líneas de código propio, 32 generadores de documentos.
 - **Shoot in México:** 32 estados, 2 478 municipios, 128 fotografías con crédito y licencia, 280 proveedores.
 - **Catálogo Alebrije:** 110 películas, 110 carteles y fichas, 103 videos, 4 idiomas.
 - **ECALE:** 35 películas, 25 grados, 44 temáticas.
 
-## Con qué trabajo
+## Qué hago
 
-DaVinci Resolve · Premiere · Veo · Pixomi · Kling · Python · Swift · TypeScript · React · Vite · JavaScript · SQLite · Ollama · MLX · WordPress · firma y notarización de Apple
+Dirección de fotografía y operación de cámara · Montaje y etalonaje · Producción con IA gestionada del concepto a la entrega · Diseño de producto e interfaz · Desarrollo de aplicaciones de escritorio, web y móviles · IA integrada en el producto · Firma, publicación y despliegue · Auditorías de datos
 
 ## Contacto
 

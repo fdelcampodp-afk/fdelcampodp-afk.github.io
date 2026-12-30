@@ -67,6 +67,7 @@ a{color:inherit}
 .studio{max-width:780px;margin:-8px 0 44px}
 .studio .kicker{display:block;margin-bottom:16px;color:var(--soft)}
 .studio p{margin:0;font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--soft)}
+main p,.cols li,footer p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
 .sec-h h2{font-size:clamp(28px,3.6vw,44px);line-height:1.05;margin:0}
 .idx{border-top:1px solid var(--line)}
 .idx a{display:grid;grid-template-columns:70px 1.1fr 1.6fr 150px 28px;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s,background .25s}
@@ -286,7 +287,7 @@ html[lang=en] [data-es]{display:none!important}
     <div class="bio">
       <p data-es>Director de fotografía y operador de cámara desde 2001, en México, España, Reino Unido, Malta e Italia.</p>
       <p data-en>Director of photography and camera operator since 2001, in Mexico, Spain, the UK, Malta and Italy.</p>
-      <p data-es>Empecé como asistente de cámara y pasé a operar en series para Netflix, HBO, Amazon Prime Video y Telemundo, y en largometrajes. Como director de fotografía he firmado largos, cortos y una serie; «Metanoia-Mexico» recibió dos premios de cinematografía en 2023.</p>
+      <p data-es>Empecé como asistente de cámara y pasé a operar en series para Netflix, HBO, Amazon Prime Video y Telemundo, y en largometrajes. Como director de fotografía he firmado largometrajes, cortometrajes y una serie; «Metanoia-Mexico» recibió dos premios de cinematografía en 2023.</p>
       <p data-en>I started as a camera assistant and went on to operate on series for Netflix, HBO, Amazon Prime Video and Telemundo, and on feature films. As director of photography I've shot features, shorts and a series; "Metanoia-Mexico" won two cinematography awards in 2023.</p>
       <p data-es>Desde 2024 construyo FTNA y dirijo piezas generadas con IA, con el mismo criterio de óptica, luz y continuidad que en un set.</p>
       <p data-en>Since 2024 I've been building FTNA and directing AI-generated pieces, with the same eye for lenses, light and continuity as on a set.</p>
@@ -359,30 +360,30 @@ html[lang=en] [data-es]{display:none!important}
     <figure class="shot wide"><img src="assets/ftna-documentos.jpg" width="1600" height="1000" loading="lazy" alt="FTNA: árbol de documentos generados a partir de un guion"><figcaption data-es>Escritorio · documentos generados por etapa</figcaption><figcaption data-en>Desktop · documents generated per stage</figcaption></figure>
     <div class="stack">
       <figure class="shot"><img src="assets/ftna-tipo.jpg" width="798" height="726" loading="lazy" alt="FTNA: asistente, tipo de producción"><figcaption data-es>Asistente · tipo de producción</figcaption><figcaption data-en>Wizard · production type</figcaption></figure>
-      <figure class="shot"><img src="assets/ftna-tabulador.jpg" width="860" height="782" loading="lazy" alt="FTNA: asistente, tabulador de crew"><figcaption data-es>Asistente · tabulador de crew</figcaption><figcaption data-en>Wizard · crew rate card</figcaption></figure>
+      <figure class="shot"><img src="assets/ftna-tabulador.jpg" width="860" height="782" loading="lazy" alt="FTNA: asistente, tabulador de equipo técnico"><figcaption data-es>Asistente · tabulador de equipo técnico</figcaption><figcaption data-en>Wizard · crew rate card</figcaption></figure>
     </div>
   </div>
   <div class="cols rv">
     <div>
       <h3 data-es>El reto</h3><h3 data-en>The challenge</h3>
       <p data-es>Preparar un rodaje exige decenas de documentos que salen del mismo guion: desgloses, plan de producción, hojas de llamado, reportes diarios, presupuesto. Hacerlos a mano toma semanas y cada país los pide distinto.</p>
-      <p data-es>Y el guion es el activo más delicado de una producción: no puede viajar a un servidor ajeno.</p>
+      <p data-es>Además, el guion es el activo más delicado de una producción y no puede viajar a un servidor ajeno.</p>
       <p data-en>Prepping a shoot takes dozens of documents that all come from the same screenplay: breakdowns, production plan, call sheets, daily reports, budget. By hand it takes weeks, and every country wants them differently.</p>
-      <p data-en>And the screenplay is a production's most sensitive asset: it cannot travel to someone else's server.</p>
+      <p data-en>The screenplay is also a production's most sensitive asset, and it cannot travel to someone else's server.</p>
     </div>
     <div>
       <h3 data-es>Lo que construí</h3><h3 data-en>What I built</h3>
       <ul data-es>
-        <li>Aplicación de escritorio para macOS, aplicación web con usuarios, pagos y descargas, y apps nativas en SwiftUI. FTNA Scouting está publicada en App Store.</li>
-        <li>Un asistente que configura idioma, país, moneda, tipo de producción, tabulador de crew y financiamiento antes de procesar.</li>
-        <li>IA local: modelos servidos con Ollama en escritorio y MLX en iOS, más redes propias que etiquetan los renglones del guion y reconocen los documentos entregados.</li>
-        <li>Una fábrica de entrega con compuertas: firma, notarización de Apple, stapling, instalación transaccional y verificación de paridad antes de publicar.</li>
+        <li>Aplicación de escritorio para macOS, aplicación web con usuarios, pagos y descargas, y aplicaciones nativas para iOS. FTNA Scouting está publicada en App Store.</li>
+        <li>Un asistente que configura idioma, país, moneda, tipo de producción, tabulador de equipo técnico y financiamiento antes de procesar.</li>
+        <li>IA local: los modelos corren en el equipo del usuario, tanto en el escritorio como en el móvil, junto con redes propias que etiquetan los renglones del guion y reconocen los documentos entregados.</li>
+        <li>Una fábrica de entrega con compuertas: firma, notarización de Apple, instalación transaccional y verificación de paridad antes de publicar.</li>
       </ul>
       <ul data-en>
-        <li>A macOS desktop app, a web app with accounts, payments and downloads, and native SwiftUI apps. FTNA Scouting is published on the App Store.</li>
+        <li>A macOS desktop app, a web app with accounts, payments and downloads, and native iOS apps. FTNA Scouting is published on the App Store.</li>
         <li>A wizard that sets language, country, currency, production type, crew rate card and financing before processing.</li>
-        <li>On-device AI: models served with Ollama on desktop and MLX on iOS, plus custom networks that label screenplay lines and recognise delivered documents.</li>
-        <li>A gated release pipeline: signing, Apple notarization, stapling, transactional install and parity checks before anything ships.</li>
+        <li>On-device AI: the models run on the user's own machine, on desktop and on mobile, alongside custom networks that label screenplay lines and recognise delivered documents.</li>
+        <li>A gated release pipeline: signing, Apple notarization, transactional install and parity checks before anything ships.</li>
       </ul>
     </div>
     <div>
@@ -390,12 +391,12 @@ html[lang=en] [data-es]{display:none!important}
       <div class="figs">
         <div><b>19</b><span data-es>países con documentos propios</span><span data-en>countries with their own documents</span></div>
         <div><b>10</b><span data-es>idiomas</span><span data-en>languages</span></div>
-        <div><b>124 000</b><span data-es>líneas de Python propio</span><span data-en>lines of original Python</span></div>
+        <div><b>124 000</b><span data-es>líneas de código propio</span><span data-en>lines of original code</span></div>
         <div><b>32</b><span data-es>generadores de documentos</span><span data-en>document generators</span></div>
       </div>
     </div>
   </div>
-  <div class="tags rv"><span>Python</span><span>Swift</span><span>MLX</span><span>Ollama</span><span>SQLite</span><span data-es>Redes propias</span><span data-en>Custom networks</span><span data-es>Notarización Apple</span><span data-en>Apple notarization</span><span data-es>Pagos</span><span data-en>Payments</span></div>
+  <div class="tags rv"><span data-es>IA local</span><span data-en>On-device AI</span><span data-es>Redes propias</span><span data-en>Custom networks</span><span data-es>Firma y notarización</span><span data-en>Signing and notarization</span><span data-es>Pagos</span><span data-en>Payments</span><span data-es>19 países</span><span data-en>19 countries</span></div>
 </div></article>
 
 <article class="case" id="shoot" style="--c:#e8457f"><div class="wrap">
@@ -403,7 +404,7 @@ html[lang=en] [data-es]{display:none!important}
     <div>
       <span class="num">02 · <span data-es>Encargo de la Comisión Mexicana de Filmaciones</span><span data-en>Commissioned by the Comisión Mexicana de Filmaciones</span></span>
       <h2 class="x">Shoot in México</h2>
-      <p class="lead" data-es>El sitio que presenta a México como locación ante producciones de todo el mundo, y la app con la que un scouter documenta una locación y la entrega lista para producción.</p>
+      <p class="lead" data-es>El sitio que presenta a México como locación ante producciones de todo el mundo, y la app con la que un localizador documenta una locación y la entrega lista para producción.</p>
       <p class="lead" data-en>The site that presents Mexico as a location to productions worldwide, and the app a scout uses to document a location and hand it over production-ready.</p>
     </div>
     <dl class="facts">
@@ -427,7 +428,7 @@ html[lang=en] [data-es]{display:none!important}
     <div>
       <h3 data-es>El reto</h3><h3 data-en>The challenge</h3>
       <p data-es>Una producción extranjera decide dónde filmar con información dispersa: qué ofrece cada estado, qué incentivos hay, a quién llamar. La comisión necesitaba reunirlo en un solo lugar, verificable y en el idioma de quien lo consulta.</p>
-      <p data-es>En campo, el scouter necesita lo contrario: capturar rápido y entregar un expediente que producción pueda usar sin rehacerlo.</p>
+      <p data-es>En campo, el localizador necesita lo contrario: capturar rápido y entregar un expediente que producción pueda usar sin rehacerlo.</p>
       <p data-en>A foreign production chooses where to shoot from scattered information: what each state offers, which incentives exist, who to call. The commission needed it in one place, verifiable, in the reader's own language.</p>
       <p data-en>In the field the scout needs the opposite: capture fast and hand over a file production can use without redoing it.</p>
     </div>
@@ -458,7 +459,7 @@ html[lang=en] [data-es]{display:none!important}
       </div>
     </div>
   </div>
-  <div class="tags rv"><span>React</span><span>Vite</span><span>TypeScript</span><span>Swift 6</span><span>iOS 17</span><span>Apple Maps</span><span>PDF · XLSX</span><span>i18n</span></div>
+  <div class="tags rv"><span data-es>Sitio web</span><span data-en>Website</span><span data-es>App iOS</span><span data-en>iOS app</span><span data-es>Mapas</span><span data-en>Maps</span><span data-es>PDF · XLSX</span><span data-en>PDF · XLSX</span><span data-es>Multiidioma</span><span data-en>Multilingual</span></div>
 </div></article>
 
 <article class="case" id="alebrije" style="--c:#f0b84a"><div class="wrap">
@@ -513,7 +514,7 @@ html[lang=en] [data-es]{display:none!important}
       </div>
     </div>
   </div>
-  <div class="tags rv"><span>JavaScript</span><span>HTML · CSS</span><span>WordPress</span><span>i18n</span></div>
+  <div class="tags rv"><span data-es>Sitio web</span><span data-en>Website</span><span data-es>WordPress</span><span data-en>WordPress</span><span data-es>Multiidioma</span><span data-en>Multilingual</span></div>
 </div></article>
 
 <article class="case" id="ecale" style="--c:#7fc7c8"><div class="wrap">
@@ -544,14 +545,14 @@ html[lang=en] [data-es]{display:none!important}
     <div>
       <h3 data-es>Lo que construí</h3><h3 data-en>What I built</h3>
       <ul data-es>
-        <li>Aplicación local de macOS con backend propio: el docente navega por grado, eje, temática y película.</li>
+        <li>Aplicación local de macOS con servidor propio: el docente navega por grado, eje, temática y película.</li>
         <li>Fichas de película con enfoque de mediación, temas y recursos didácticos.</li>
         <li>Panel de administración para dar de alta docentes y agregar únicamente los videos autorizados.</li>
         <li>Versión web de consulta, de solo lectura y sin datos de usuarios.</li>
         <li>Códigos QR impresos que abren cada película.</li>
       </ul>
       <ul data-en>
-        <li>A local macOS app with its own backend: teachers browse by grade, axis, theme and film.</li>
+        <li>A local macOS app with its own server: teachers browse by grade, axis, theme and film.</li>
         <li>Film sheets with the teaching approach, themes and classroom resources.</li>
         <li>An admin panel to enrol teachers and add only the cleared videos.</li>
         <li>A read-only web version for browsing, with no user data.</li>
@@ -568,7 +569,7 @@ html[lang=en] [data-es]{display:none!important}
       </div>
     </div>
   </div>
-  <div class="tags rv"><span>Swift</span><span>Python</span><span>JavaScript</span><span>macOS</span></div>
+  <div class="tags rv"><span data-es>App de escritorio</span><span data-en>Desktop app</span><span data-es>Versión web</span><span data-en>Web version</span><span data-es>Códigos QR</span><span data-en>QR codes</span></div>
 </div></article>
 
 <section class="sec" id="metodo" style="padding-top:140px"><div class="wrap">
@@ -582,32 +583,34 @@ html[lang=en] [data-es]{display:none!important}
 </div></section>
 
 <section class="sec" id="capacidades"><div class="wrap">
-  <div class="sec-h"><h2 class="x"><span data-es>Capacidades</span><span data-en>Skills</span></h2><span class="kicker"><span data-es>Con qué trabajo</span><span data-en>What I work with</span></span></div>
+  <div class="sec-h"><h2 class="x"><span data-es>Capacidades</span><span data-en>Skills</span></h2><span class="kicker"><span data-es>Qué hago</span><span data-en>What I do</span></span></div>
   <div class="skills rv">
     <div><h3 data-es>Imagen</h3><h3 data-en>Image</h3><ul>
       <li data-es>Dirección de fotografía</li><li data-en>Cinematography</li>
+      <li data-es>Operación de cámara</li><li data-en>Camera operating</li>
       <li data-es>Montaje y etalonaje</li><li data-en>Editing and colour grading</li>
-      <li>DaVinci Resolve · Premiere</li>
-      <li data-es>Generación con Veo, Pixomi y Kling</li><li data-en>Generation with Veo, Pixomi and Kling</li>
-      <li data-es>Prompts por plano y continuidad</li><li data-en>Shot-level prompts and continuity</li></ul></div>
+      <li data-es>Continuidad visual entre planos</li><li data-en>Shot-to-shot visual continuity</li></ul></div>
+    <div><h3 data-es>Producción con IA</h3><h3 data-en>AI production</h3><ul>
+      <li data-es>Gestión integral, del concepto a la entrega</li><li data-en>End-to-end management, from concept to delivery</li>
+      <li data-es>Dirección creativa y guion técnico</li><li data-en>Creative direction and shot planning</li>
+      <li data-es>Generación y selección de imagen plano a plano</li><li data-en>Shot-by-shot image generation and selection</li>
+      <li data-es>Montaje, color y sonido finales</li><li data-en>Final edit, colour and sound</li>
+      <li data-es>Control de calidad y de continuidad</li><li data-en>Quality and continuity control</li></ul></div>
     <div><h3 data-es>Producto y diseño</h3><h3 data-en>Product and design</h3><ul>
       <li data-es>Diseño de interfaz</li><li data-en>Interface design</li>
       <li data-es>Identidad de producto</li><li data-en>Product identity</li>
       <li data-es>Piezas de lanzamiento en video</li><li data-en>Launch films</li>
       <li data-es>Internacionalización</li><li data-en>Internationalisation</li></ul></div>
     <div><h3 data-es>Desarrollo</h3><h3 data-en>Engineering</h3><ul>
-      <li>Python</li><li>Swift</li><li>TypeScript · React · Vite</li><li>JavaScript · HTML · CSS</li><li>SQLite</li></ul></div>
-    <div><h3 data-es>Inteligencia artificial</h3><h3 data-en>Artificial intelligence</h3><ul>
-      <li data-es>Modelos locales con Ollama</li><li data-en>Local models with Ollama</li>
-      <li data-es>MLX en dispositivos Apple</li><li data-en>MLX on Apple devices</li>
-      <li data-es>Redes propias de clasificación</li><li data-en>Custom classification networks</li>
-      <li data-es>Evaluación en modo sombra</li><li data-en>Shadow-mode evaluation</li></ul></div>
+      <li data-es>Aplicaciones de escritorio, web y móviles</li><li data-en>Desktop, web and mobile applications</li>
+      <li data-es>Arquitectura y modelo de datos</li><li data-en>Architecture and data modelling</li>
+      <li data-es>IA integrada en el producto</li><li data-en>AI built into the product</li>
+      <li data-es>Modelos propios de clasificación</li><li data-en>Custom classification models</li></ul></div>
     <div><h3 data-es>Entrega</h3><h3 data-en>Delivery</h3><ul>
-      <li data-es>Firma y notarización de Apple</li><li data-en>Apple signing and notarization</li>
-      <li>App Store</li>
-      <li>WordPress</li>
+      <li data-es>Firma y publicación en tiendas de aplicaciones</li><li data-en>Signing and app store release</li>
+      <li data-es>Despliegue web</li><li data-en>Web deployment</li>
       <li data-es>Auditorías de datos y de paridad</li><li data-en>Data and parity audits</li>
-      <li>Git · GitHub</li></ul></div>
+      <li data-es>Documentación y traspaso al cliente</li><li data-en>Documentation and client handover</li></ul></div>
   </div>
 </div></section>
 

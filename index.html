@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernando del Campo Lozano · Portafolio</title>
+<meta name="description" content="Director de fotografía con 25 años en cine y series. Producción con IA generativa y software de producción audiovisual: dos reels, cuatro proyectos y trayectoria.">
+<meta property="og:title" content="Fernando del Campo Lozano · Portafolio">
+<meta property="og:description" content="Director de fotografía · Producción con IA · Tecnología de producción audiovisual.">
+<meta property="og:image" content="assets/reel-ia-poster.jpg">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Archivo";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{
+  --bg:#0b0b0c;--surf:#131315;--line:#27272b;--ink:#f3f0ea;--soft:#cfcbc3;--mute:#9d9991;--dim:#77736c;--ac:#e8c27a;
+  --sans:"Archivo",-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --w:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.62 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--ac);color:#000}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 32px}
+.x{font-stretch:125%;font-weight:800;letter-spacing:-.015em}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);font-weight:600}
+
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.82);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:20px}
+.brand{font-stretch:125%;font-weight:800;font-size:15px;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.brand i{font-style:normal;color:var(--ac)}
+.nav nav{display:flex;gap:26px;font-size:14px}
+.nav nav a{text-decoration:none;color:var(--mute);transition:color .2s}
+.nav nav a:hover{color:var(--ink)}
+.lang{font:600 12px/1 var(--sans);letter-spacing:.12em;background:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;transition:border-color .2s}
+.lang:hover{border-color:var(--ac)}
+
+.hero{padding:96px 0 40px}
+.hero h1{font-size:clamp(44px,8.4vw,118px);line-height:.94;margin:22px 0 34px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.hero .lede{font-size:clamp(19px,2.1vw,25px);line-height:1.45;color:var(--soft);max-width:33em;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;text-decoration:none;padding:15px 24px;border-radius:999px;border:1px solid var(--line);transition:all .2s}
+.btn.p{background:var(--ink);color:#0b0b0c;border-color:var(--ink)}
+.btn.p:hover{background:var(--ac);border-color:var(--ac)}
+.btn:not(.p):hover{border-color:var(--ink)}
+.reel{margin:72px 0 0;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#02040a;aspect-ratio:16/9}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 24px 18px;font-size:13px;color:#d8d4cc;background:linear-gradient(transparent,rgba(0,0,0,.72));display:flex;justify-content:space-between;gap:16px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.strip .shot{aspect-ratio:16/9}
+.pieces{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:26px;align-items:center}
+.pieces .kicker{margin-right:8px}
+.pieces span:not(.kicker){font-size:13.5px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+.pieces .kicker span{all:unset}
+.case .reel{margin-top:54px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:72px}
+.stats div{padding:30px 22px 28px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font-stretch:125%;font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.stats span{display:block;margin-top:10px;font-size:13.5px;line-height:1.4;color:var(--mute)}
+
+.sec{padding:110px 0 0}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:34px}
+.studio{max-width:780px;margin:-8px 0 44px}
+.studio .kicker{display:block;margin-bottom:16px;color:var(--soft)}
+.studio p{margin:0;font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--soft)}
+.sec-h h2{font-size:clamp(28px,3.6vw,44px);line-height:1.05;margin:0}
+.idx{border-top:1px solid var(--line)}
+.idx a{display:grid;grid-template-columns:70px 1.1fr 1.6fr 150px 28px;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s,background .25s}
+.idx a:hover{padding-left:14px;padding-right:14px;background:var(--surf)}
+.idx .n{font-size:13px;color:var(--dim);font-weight:600;letter-spacing:.1em}
+.idx .t{font-stretch:125%;font-weight:800;font-size:clamp(20px,2.3vw,28px);letter-spacing:-.01em}
+.idx .d{color:var(--mute);font-size:15.5px}
+.idx .p{font-size:13px;color:var(--mute);text-align:right}
+.idx .ar{color:var(--c);font-size:20px;transition:transform .25s}
+.idx a:hover .ar{transform:translateX(5px)}
+
+.case{padding:120px 0 0;scroll-margin-top:40px}
+.case-top{display:grid;grid-template-columns:1fr 330px;gap:60px;align-items:end;border-top:1px solid var(--line);padding-top:34px}
+.case .num{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.2em;font-weight:600;color:var(--c);text-transform:uppercase}
+.case .num::before{content:"";width:34px;height:2px;background:var(--c)}
+.case h2{font-size:clamp(42px,7vw,100px);line-height:.94;margin:20px 0 22px}
+.case .lead{font-size:clamp(19px,2vw,24px);line-height:1.42;color:#d6d2ca;margin:0;max-width:26em}
+.facts{margin:0;font-size:14.5px}
+.facts div{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-top:1px solid var(--line)}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{color:var(--dim)}
+.facts dd{margin:0;text-align:right}
+.media{margin-top:54px;display:grid;gap:16px}
+.shot{margin:0;position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surf);cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.018)}
+.shot:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.shot figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;padding:6px 11px;border-radius:999px;background:rgba(8,8,9,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#e4e0d8;border:1px solid rgba(255,255,255,.08)}
+.g-a{grid-template-columns:1.65fr 1fr}
+.g-a .wide{aspect-ratio:16/10}
+.g-a .stack{display:grid;gap:16px;grid-template-rows:1fr 1fr;min-height:0}
+.g-a .stack .shot{height:0;min-height:100%}
+.g-a .stack img{object-position:center}
+.g-2{grid-template-columns:1fr 1fr}
+.g-2 .shot{aspect-ratio:4/3}
+.g-b{grid-template-columns:1fr 250px;align-items:start}
+.g-b .wide{aspect-ratio:16/9}
+.g-p{grid-template-columns:repeat(4,1fr)}
+.phone{border-radius:26px;aspect-ratio:700/1521}
+.g-s{grid-template-columns:1fr 1fr}
+.g-s .shot{aspect-ratio:16/10}
+.logo-card{display:flex;align-items:center;justify-content:center;background:#000;cursor:default}
+.logo-card img{width:44%;height:auto;object-fit:contain}
+.logo-card:hover img{transform:none}
+.cols{display:grid;grid-template-columns:1fr 1.25fr .9fr;gap:54px;margin-top:64px}
+.cols h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:600;margin:0 0 18px}
+.cols p{margin:0 0 14px;color:var(--soft)}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols li{position:relative;padding:0 0 13px 22px;color:var(--soft)}
+.cols li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--c)}
+.figs div{padding:14px 0;border-top:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.figs b{font-stretch:125%;font-weight:800;font-size:28px;letter-spacing:-.02em;white-space:nowrap}
+.figs span{font-size:13.5px;color:var(--mute);text-align:right}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.tags span{font-size:12.5px;font-weight:500;padding:7px 13px;border-radius:999px;border:1px solid var(--line);color:#cbc7bf;background:var(--surf)}
+
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.grid4>div{padding:30px 26px 34px 0;border-bottom:1px solid var(--line)}
+.grid4>div+div{padding-left:26px;border-left:1px solid var(--line)}
+.grid4 .k{font-size:12.5px;color:var(--ac);font-weight:600;letter-spacing:.14em}
+.grid4 h3{font-stretch:125%;font-weight:800;font-size:20px;line-height:1.15;margin:14px 0 12px;letter-spacing:-.01em}
+.grid4 p{margin:0;font-size:15.5px;color:var(--mute);line-height:1.55}
+.skills{display:grid;grid-template-columns:repeat(5,1fr);gap:32px}
+.skills h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:600;margin:0 0 16px}
+.skills ul{list-style:none;margin:0;padding:0;font-size:15.5px}
+.skills li{padding:9px 0;border-top:1px solid var(--line);color:#d6d2ca}
+
+.two{display:grid;grid-template-columns:1fr 1.5fr;gap:70px;align-items:start}
+.bio p{margin:0 0 16px;color:var(--soft);font-size:18px;line-height:1.6}
+.bio p:nth-child(-n+2){font-size:clamp(20px,2vw,24px);line-height:1.42;color:var(--ink)}
+.film{width:100%;border-collapse:collapse;font-size:15px}
+.film td{padding:12px 14px 12px 0;border-top:1px solid var(--line);vertical-align:top}
+.film tr:last-child td{border-bottom:1px solid var(--line)}
+.film td:first-child{color:var(--dim);width:64px;font-variant-numeric:tabular-nums}
+.film td:nth-child(2){font-weight:600}
+.film td:nth-child(2) small{display:block;font-weight:400;color:var(--mute);font-size:13px;margin-top:2px}
+.film td:nth-child(n+3){color:var(--mute);text-align:right;padding-right:0}
+.more{margin-top:18px;font-size:14px;color:var(--mute)}
+.more a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.more a:hover{border-color:var(--ac)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:70px}
+.three h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:600;margin:0 0 16px}
+.three ul{list-style:none;margin:0;padding:0;font-size:15.5px}
+.three li{padding:11px 0;border-top:1px solid var(--line);color:#d6d2ca}
+.three li small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.clinks{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:10px}
+.clinks>*{display:block;padding:22px 20px 24px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:color .2s}
+.clinks a:hover{color:var(--ac)}
+.clinks small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:600;margin-bottom:8px}
+.clinks b{font-weight:600;font-size:17px;word-break:break-word}
+.contact{margin-top:130px;border-top:1px solid var(--line);padding:90px 0 60px}
+.contact h2{font-size:clamp(36px,6.4vw,90px);line-height:.96;margin:18px 0 34px;text-wrap:balance}
+.contact p{color:var(--mute);max-width:34em;margin:0}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.lb{position:fixed;inset:0;z-index:100;background:rgba(4,4,5,.94);display:none;align-items:center;justify-content:center;padding:28px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb button{position:absolute;top:18px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surf);color:var(--ink);font-size:20px;cursor:pointer}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.shot img{transition:none}}
+
+[data-en]{display:none!important}
+html[lang=en] [data-en]{display:revert!important}
+html[lang=en] [data-es]{display:none!important}
+
+@media (max-width:980px){
+  .nav nav{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+  .stats div:nth-child(-n+2){border-top:0}
+  .idx a{grid-template-columns:44px 1fr 24px}
+  .idx .d,.idx .p{display:none!important}
+  .case-top{grid-template-columns:1fr;gap:34px}
+  .cols{grid-template-columns:1fr;gap:40px}
+  .g-a,.g-b{grid-template-columns:1fr}
+  .g-a .stack{grid-template-rows:none;grid-template-columns:1fr 1fr}
+  .g-a .stack .shot{aspect-ratio:1/1;height:auto;min-height:0}
+  .g-b .phone{max-width:240px}
+  .g-p{grid-template-columns:repeat(2,1fr)}
+  .grid4{grid-template-columns:1fr 1fr}
+  .grid4>div{padding:26px 20px 28px 0!important;border-left:0!important}
+  .skills{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr;gap:44px}
+  .three{grid-template-columns:1fr;gap:36px}
+  .strip{grid-template-columns:1fr 1fr}
+  .clinks{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .wrap{padding:0 20px}
+  .hero{padding-top:56px}
+  .reel figcaption span:last-child{display:none!important}
+  .g-2,.g-s{grid-template-columns:1fr}
+  .grid4,.skills,.clinks{grid-template-columns:1fr}
+  .film td:nth-child(n+3){display:none!important}
+  .sec{padding-top:80px}
+  .case{padding-top:90px}
+}
+</style>
+</head>
+<body>
+
+<div class="nav"><div class="wrap">
+  <a class="brand" href="#top">FERNANDO DEL CAMPO<i>.</i></a>
+  <nav>
+    <a href="#reel">Reel</a>
+    <a href="#trayectoria"><span data-es>Trayectoria</span><span data-en>Career</span></a>
+    <a href="#proyectos">FTNA</a>
+    <a href="#capacidades"><span data-es>Capacidades</span><span data-en>Skills</span></a>
+    <a href="#contacto"><span data-es>Contacto</span><span data-en>Contact</span></a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Switch language">EN</button>
+</div></div>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="kicker"><span data-es>Director de fotografía · Producción con IA · Fundador de FTNA</span><span data-en>Director of photography · AI production · Founder of FTNA</span></div>
+  <h1 class="x">
+    <span data-es>Cine, código e IA, <em>de la idea a la entrega.</em></span>
+    <span data-en>Film, code and AI, <em>from idea to release.</em></span>
+  </h1>
+  <p class="lede" data-es>Soy Fernando del Campo Lozano. Llevo 25 años en el departamento de cámara de películas, series y publicidad. Hoy dirijo y monto piezas generadas con IA y, desde FTNA, el estudio que fundé, construyo el software con el que se prepara un rodaje.</p>
+  <p class="lede" data-en>I'm Fernando del Campo Lozano. I've spent 25 years in the camera department on films, series and commercials. Today I direct and edit AI-generated pieces and, through FTNA, the studio I founded, build the software a shoot is prepared with.</p>
+  <div class="cta">
+    <a class="btn p" href="#reel"><span data-es>Ver el reel</span><span data-en>Watch the reel</span> ↓</a>
+    <a class="btn" href="#proyectos"><span data-es>Estudio FTNA</span><span data-en>FTNA studio</span></a>
+    <a class="btn" href="mailto:fdelcampodp@me.com"><span data-es>Contacto</span><span data-en>Contact</span></a>
+  </div>
+
+  <figure class="reel rv" id="reel" style="scroll-margin-top:84px">
+    <video controls playsinline preload="none" poster="assets/reel-ia-poster.jpg">
+      <source src="assets/reel-ia.mp4" type="video/mp4">
+    </video>
+  </figure>
+  <div class="pieces rv">
+    <span class="kicker"><span data-es>Reel IA 2026 · 3:17 · dirección y montaje</span><span data-en>AI reel 2026 · 3:17 · directed and edited</span></span>
+    <span>Ford Focus</span><span>Conciencia</span><span>La Endiablada</span><span>Vienes de noche</span><span>Amar te duele</span><span>Roller Derby</span><span>Rom-com</span>
+  </div>
+  <div class="strip rv">
+    <figure class="shot"><img src="assets/reel-10.jpg" width="900" height="506" loading="lazy" alt="Fotograma del Reel IA: coche en carretera de costa"></figure>
+    <figure class="shot"><img src="assets/reel-84.jpg" width="900" height="506" loading="lazy" alt="Fotograma del Reel IA: cocina"></figure>
+    <figure class="shot"><img src="assets/reel-120.jpg" width="900" height="506" loading="lazy" alt="Fotograma del Reel IA: pareja en un sofá"></figure>
+    <figure class="shot"><img src="assets/reel-176.jpg" width="900" height="506" loading="lazy" alt="Fotograma del Reel IA: roller derby"></figure>
+  </div>
+
+  <figure class="reel rv" id="reel-cine" style="scroll-margin-top:84px">
+    <video controls playsinline preload="none" poster="assets/reel-2025-poster.jpg">
+      <source src="assets/reel-2025.mp4" type="video/mp4">
+    </video>
+  </figure>
+  <div class="pieces rv">
+    <span class="kicker"><span data-es>Reel de cinefotografía · live action 2025 · 2:19 · dirección de fotografía</span><span data-en>Cinematographer reel · live action 2025 · 2:19 · director of photography</span></span>
+    <span data-es>Cine</span><span data-en>Film</span><span data-es>Series</span><span data-en>Series</span><span data-es>Publicidad</span><span data-en>Commercials</span><span data-es>Videoclips</span><span data-en>Music videos</span>
+  </div>
+  <div class="strip rv">
+    <figure class="shot"><img src="assets/reel-2025-3.jpg" width="900" height="506" loading="lazy" alt="Fotograma del reel de cinefotografía: pueblo en el desierto"></figure>
+    <figure class="shot"><img src="assets/reel-2025-52.jpg" width="900" height="506" loading="lazy" alt="Fotograma del reel de cinefotografía: mujer con cámara"></figure>
+    <figure class="shot"><img src="assets/reel-2025-101.jpg" width="900" height="506" loading="lazy" alt="Fotograma del reel de cinefotografía: fotograma de la serie Ana"></figure>
+    <figure class="shot"><img src="assets/reel-2025-129.jpg" width="900" height="506" loading="lazy" alt="Fotograma del reel de cinefotografía: guitarrista sobre un risco"></figure>
+  </div>
+
+  <div class="stats rv">
+    <div><b>25</b><span data-es>años en cine, series y publicidad</span><span data-en>years in film, series and commercials</span></div>
+    <div><b>44</b><span data-es>créditos en IMDb</span><span data-en>IMDb credits</span></div>
+    <div><b>2</b><span data-es>premios internacionales de cinematografía</span><span data-en>international cinematography awards</span></div>
+    <div><b>4</b><span data-es>productos de software, de principio a fin</span><span data-en>software products, end to end</span></div>
+    <div><b>19</b><span data-es>países cubiertos por FTNA</span><span data-en>countries covered by FTNA</span></div>
+  </div>
+</div></section>
+
+<section class="sec" id="trayectoria" style="padding-top:140px"><div class="wrap">
+  <div class="sec-h"><h2 class="x"><span data-es>Trayectoria</span><span data-en>Career</span></h2><span class="kicker">2001 — 2026</span></div>
+  <div class="two rv">
+    <div class="bio">
+      <p data-es>Director de fotografía y operador de cámara desde 2001, en México, España, Reino Unido, Malta e Italia.</p>
+      <p data-en>Director of photography and camera operator since 2001, in Mexico, Spain, the UK, Malta and Italy.</p>
+      <p data-es>Empecé como asistente de cámara y pasé a operar en series para Netflix, HBO, Amazon Prime Video y Telemundo, y en largometrajes. Como director de fotografía he firmado largos, cortos y una serie; «Metanoia-Mexico» recibió dos premios de cinematografía en 2023.</p>
+      <p data-en>I started as a camera assistant and went on to operate on series for Netflix, HBO, Amazon Prime Video and Telemundo, and on feature films. As director of photography I've shot features, shorts and a series; "Metanoia-Mexico" won two cinematography awards in 2023.</p>
+      <p data-es>Desde 2024 construyo FTNA y dirijo piezas generadas con IA, con el mismo criterio de óptica, luz y continuidad que en un set.</p>
+      <p data-en>Since 2024 I've been building FTNA and directing AI-generated pieces, with the same eye for lenses, light and continuity as on a set.</p>
+    </div>
+    <div>
+      <table class="film">
+        <tr><td>2026</td><td>Chat Familiar<small data-es>Largometraje · en producción</small><small data-en>Feature film · in production</small></td><td data-es>Director de fotografía</td><td data-en>Director of photography</td></tr>
+        <tr><td>2024</td><td>Rafa Márquez: El capitán<small data-es>Documental · Netflix</small><small data-en>Documentary · Netflix</small></td><td data-es>Operador de cámara B</td><td data-en>B camera operator</td></tr>
+        <tr><td>2021</td><td>Metanoia-Mexico<small data-es>Cortometraje · 2 premios</small><small data-en>Short film · 2 awards</small></td><td data-es>Director de fotografía · coproductor</td><td data-en>Director of photography · co-producer</td></tr>
+        <tr><td>2021</td><td>Instantes – Docuficción del Covid<small data-es>Largometraje</small><small data-en>Feature film</small></td><td data-es>Director de fotografía</td><td data-en>Director of photography</td></tr>
+        <tr><td>2021</td><td>Monarca<small data-es>Serie · Netflix</small><small data-en>Series · Netflix</small></td><td data-es>Operador de cámara</td><td data-en>Camera operator</td></tr>
+        <tr><td>2020</td><td>Ana<small data-es>Miniserie · Amazon Prime Video</small><small data-en>Miniseries · Amazon Prime Video</small></td><td data-es>Operador de cámara B</td><td data-en>B camera operator</td></tr>
+        <tr><td>2014</td><td>Sr. Ávila<small data-es>Serie · HBO</small><small data-en>Series · HBO</small></td><td data-es>Operador de cámara</td><td data-en>Camera operator</td></tr>
+        <tr><td>2009</td><td>Dragonball Evolution<small data-es>Largometraje · 20th Century Fox</small><small data-en>Feature film · 20th Century Fox</small></td><td data-es>Coordinador de efectos visuales</td><td data-en>Visual effects coordinator</td></tr>
+      </table>
+      <p class="more"><span data-es>Filmografía completa, 44 créditos:</span><span data-en>Full filmography, 44 credits:</span> <a href="https://www.imdb.com/name/nm2021040/">IMDb ↗</a></p>
+    </div>
+  </div>
+  <div class="three rv">
+    <div><h3 data-es>Premios</h3><h3 data-en>Awards</h3><ul>
+      <li>Gold Award · <span data-es>Mejor Cinematografía</span><span data-en>Best Cinematography</span><small>International Gold Awards, 2023 · «Metanoia-Mexico»</small></li>
+      <li>Silver Award · <span data-es>Cinematografía</span><span data-en>Cinematography</span><small>Milan Gold Awards, 2023 · «Metanoia-Mexico»</small></li></ul></div>
+    <div><h3 data-es>Formación</h3><h3 data-en>Education</h3><ul>
+      <li><span data-es>Máster en Inteligencia Artificial Aplicada</span><span data-en>Master's in Applied Artificial Intelligence</span><small>Instituto Europeo de Posgrado, Madrid · <span data-es>en curso</span><span data-en>in progress</span></small></li>
+      <li><span data-es>Máster en Cinematografía</span><span data-en>Master's in Cinematography</span><small>ESCAC, Barcelona · 2004–2005</small></li></ul></div>
+    <div><h3 data-es>Videoclips y marca</h3><h3 data-en>Music videos and brands</h3><ul>
+      <li>«Al Son Son Son»<small>2026 · 4K</small></li>
+      <li>Belinda ft. Pitbull · Daddy Yankee · Mané de la Parra<small data-es>Videoclips</small><small data-en>Music videos</small></li>
+      <li>Visit Los Cabos · Cinemex · Cinépolis · SwimTrek<small data-es>Contenidos de marca y publicidad</small><small data-en>Branded content and commercials</small></li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec" id="proyectos"><div class="wrap">
+  <div class="sec-h"><h2 class="x">FTNA</h2><span class="kicker"><span data-es>Estudio · 01 — 04</span><span data-en>Studio · 01 — 04</span></span></div>
+  <div class="studio rv">
+    <span class="kicker">Film and Television Network Advances</span>
+    <p data-es>El estudio que fundé para llevar tecnología propia al trabajo de producción. Aquí está todo lo que no es cámara: un producto propio y tres desarrollos por encargo, con el diseño, el código y la IA hechos por mí de principio a fin.</p>
+    <p data-en>The studio I founded to bring purpose-built technology to production work. Everything that isn't camera lives here: one product of my own and three commissioned builds, with design, code and AI done by me end to end.</p>
+  </div>
+  <div class="idx rv">
+    <a href="#ftna" style="--c:#57aaff"><span class="n">01</span><span class="t"><span data-es>Suite FTNA</span><span data-en>FTNA suite</span></span><span class="d"><span data-es>Del guion a los documentos de producción</span><span data-en>From screenplay to production paperwork</span></span><span class="p">macOS · Web · iOS</span><span class="ar">→</span></a>
+    <a href="#shoot" style="--c:#e8457f"><span class="n">02</span><span class="t">Shoot in México</span><span class="d"><span data-es>Un país entero como locación</span><span data-en>A whole country as a location</span></span><span class="p">Web · iOS</span><span class="ar">→</span></a>
+    <a href="#alebrije" style="--c:#f0b84a"><span class="n">03</span><span class="t">Catálogo Alebrije</span><span class="d"><span data-es>110 películas, cuatro idiomas</span><span data-en>110 films, four languages</span></span><span class="p">Web · WordPress</span><span class="ar">→</span></a>
+    <a href="#ecale" style="--c:#7fc7c8"><span class="n">04</span><span class="t">ECALE</span><span class="d"><span data-es>Cine en el aula, para quien da la clase</span><span data-en>Film in the classroom, for the teacher</span></span><span class="p">macOS · Web</span><span class="ar">→</span></a>
+  </div>
+</div></section>
+
+<article class="case" id="ftna" style="--c:#57aaff"><div class="wrap">
+  <div class="case-top rv">
+    <div>
+      <span class="num">01 · <span data-es>Producto propio</span><span data-en>Own product</span></span>
+      <h2 class="x"><span data-es>Suite FTNA</span><span data-en>FTNA suite</span></h2>
+      <p class="lead" data-es>Una suite que lee el guion y entrega los documentos de producción de una película, con IA que corre en el equipo del usuario y nunca saca el guion de ahí.</p>
+      <p class="lead" data-en>A suite that reads the screenplay and delivers a film's production paperwork, with AI that runs on the user's own machine and never lets the script leave it.</p>
+    </div>
+    <dl class="facts">
+      <div><dt data-es>Rol</dt><dt data-en>Role</dt><dd data-es>Fundador, arquitecto y desarrollador</dd><dd data-en>Founder, architect and developer</dd></div>
+      <div><dt data-es>Plataformas</dt><dt data-en>Platforms</dt><dd>macOS · Web · iOS</dd></div>
+      <div><dt data-es>Publicado</dt><dt data-en>Published</dt><dd>ftna.es · App Store</dd></div>
+      <div><dt data-es>Periodo</dt><dt data-en>Period</dt><dd data-es>2024 – actualidad</dd><dd data-en>2024 – present</dd></div>
+    </dl>
+  </div>
+  <figure class="reel rv">
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/ftna-poster.jpg">
+      <source src="assets/ftna-reel.mp4" type="video/mp4">
+    </video>
+    <figcaption><span><span data-es>Pieza de lanzamiento</span><span data-en>Launch film</span></span><span>Film and Television Network Advances</span></figcaption>
+  </figure>
+  <div class="media g-a rv" style="margin-top:16px">
+    <figure class="shot wide"><img src="assets/ftna-documentos.jpg" width="1600" height="1000" loading="lazy" alt="FTNA: árbol de documentos generados a partir de un guion"><figcaption data-es>Escritorio · documentos generados por etapa</figcaption><figcaption data-en>Desktop · documents generated per stage</figcaption></figure>
+    <div class="stack">
+      <figure class="shot"><img src="assets/ftna-tipo.jpg" width="798" height="726" loading="lazy" alt="FTNA: asistente, tipo de producción"><figcaption data-es>Asistente · tipo de producción</figcaption><figcaption data-en>Wizard · production type</figcaption></figure>
+      <figure class="shot"><img src="assets/ftna-tabulador.jpg" width="860" height="782" loading="lazy" alt="FTNA: asistente, tabulador de crew"><figcaption data-es>Asistente · tabulador de crew</figcaption><figcaption data-en>Wizard · crew rate card</figcaption></figure>
+    </div>
+  </div>
+  <div class="cols rv">
+    <div>
+      <h3 data-es>El reto</h3><h3 data-en>The challenge</h3>
+      <p data-es>Preparar un rodaje exige decenas de documentos que salen del mismo guion: desgloses, plan de producción, hojas de llamado, reportes diarios, presupuesto. Hacerlos a mano toma semanas y cada país los pide distinto.</p>
+      <p data-es>Y el guion es el activo más delicado de una producción: no puede viajar a un servidor ajeno.</p>
+      <p data-en>Prepping a shoot takes dozens of documents that all come from the same screenplay: breakdowns, production plan, call sheets, daily reports, budget. By hand it takes weeks, and every country wants them differently.</p>
+      <p data-en>And the screenplay is a production's most sensitive asset: it cannot travel to someone else's server.</p>
+    </div>
+    <div>
+      <h3 data-es>Lo que construí</h3><h3 data-en>What I built</h3>
+      <ul data-es>
+        <li>Aplicación de escritorio para macOS, aplicación web con usuarios, pagos y descargas, y apps nativas en SwiftUI. FTNA Scouting está publicada en App Store.</li>
+        <li>Un asistente que configura idioma, país, moneda, tipo de producción, tabulador de crew y financiamiento antes de procesar.</li>
+        <li>IA local: modelos servidos con Ollama en escritorio y MLX en iOS, más redes propias que etiquetan los renglones del guion y reconocen los documentos entregados.</li>
+        <li>Una fábrica de entrega con compuertas: firma, notarización de Apple, stapling, instalación transaccional y verificación de paridad antes de publicar.</li>
+      </ul>
+      <ul data-en>
+        <li>A macOS desktop app, a web app with accounts, payments and downloads, and native SwiftUI apps. FTNA Scouting is published on the App Store.</li>
+        <li>A wizard that sets language, country, currency, production type, crew rate card and financing before processing.</li>
+        <li>On-device AI: models served with Ollama on desktop and MLX on iOS, plus custom networks that label screenplay lines and recognise delivered documents.</li>
+        <li>A gated release pipeline: signing, Apple notarization, stapling, transactional install and parity checks before anything ships.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-es>En cifras</h3><h3 data-en>In numbers</h3>
+      <div class="figs">
+        <div><b>19</b><span data-es>países con documentos propios</span><span data-en>countries with their own documents</span></div>
+        <div><b>10</b><span data-es>idiomas</span><span data-en>languages</span></div>
+        <div><b>124 000</b><span data-es>líneas de Python propio</span><span data-en>lines of original Python</span></div>
+        <div><b>32</b><span data-es>generadores de documentos</span><span data-en>document generators</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="tags rv"><span>Python</span><span>Swift</span><span>MLX</span><span>Ollama</span><span>SQLite</span><span data-es>Redes propias</span><span data-en>Custom networks</span><span data-es>Notarización Apple</span><span data-en>Apple notarization</span><span data-es>Pagos</span><span data-en>Payments</span></div>
+</div></article>
+
+<article class="case" id="shoot" style="--c:#e8457f"><div class="wrap">
+  <div class="case-top rv">
+    <div>
+      <span class="num">02 · <span data-es>Encargo de la Comisión Mexicana de Filmaciones</span><span data-en>Commissioned by the Comisión Mexicana de Filmaciones</span></span>
+      <h2 class="x">Shoot in México</h2>
+      <p class="lead" data-es>El sitio que presenta a México como locación ante producciones de todo el mundo, y la app con la que un scouter documenta una locación y la entrega lista para producción.</p>
+      <p class="lead" data-en>The site that presents Mexico as a location to productions worldwide, and the app a scout uses to document a location and hand it over production-ready.</p>
+    </div>
+    <dl class="facts">
+      <div><dt data-es>Rol</dt><dt data-en>Role</dt><dd data-es>Diseño y desarrollo</dd><dd data-en>Design and engineering</dd></div>
+      <div><dt data-es>Entregables</dt><dt data-en>Deliverables</dt><dd data-es>Sitio web · app iOS</dd><dd data-en>Website · iOS app</dd></div>
+      <div><dt data-es>Idiomas</dt><dt data-en>Languages</dt><dd data-es>8 en el sitio · 10 en la app</dd><dd data-en>8 on the site · 10 in the app</dd></div>
+      <div><dt data-es>Año</dt><dt data-en>Year</dt><dd>2026</dd></div>
+    </dl>
+  </div>
+  <div class="media g-p rv">
+    <figure class="shot phone"><img src="assets/mx-inicio.jpg" width="700" height="1521" loading="lazy" alt="MX Scouting: proyectos"><figcaption data-es>Proyectos</figcaption><figcaption data-en>Projects</figcaption></figure>
+    <figure class="shot phone"><img src="assets/mx-proyecto.jpg" width="700" height="1521" loading="lazy" alt="MX Scouting: captura de una locación"><figcaption data-es>Captura</figcaption><figcaption data-en>Capture</figcaption></figure>
+    <figure class="shot phone"><img src="assets/mx-entrega.jpg" width="700" height="1521" loading="lazy" alt="MX Scouting: entrega membretada en PDF y Excel"><figcaption data-es>Entrega</figcaption><figcaption data-en>Delivery</figcaption></figure>
+    <figure class="shot phone"><img src="assets/mx-idioma.jpg" width="700" height="1521" loading="lazy" alt="MX Scouting: selección de idioma"><figcaption data-es>Idioma</figcaption><figcaption data-en>Language</figcaption></figure>
+  </div>
+  <div class="media g-s rv" style="margin-top:16px">
+    <figure class="shot"><img src="assets/mx-plano.jpg" width="1400" height="1400" loading="lazy" style="object-position:center 42%" alt="Plano satelital de 5 km generado por MX Scouting"><figcaption data-es>Plano satelital de 5 km, generado por la app</figcaption><figcaption data-en>5 km satellite plan, generated by the app</figcaption></figure>
+    <figure class="shot logo-card"><img src="assets/shoot-logo.jpg" width="384" height="384" loading="lazy" alt="Shoot in México"></figure>
+  </div>
+  <div class="cols rv">
+    <div>
+      <h3 data-es>El reto</h3><h3 data-en>The challenge</h3>
+      <p data-es>Una producción extranjera decide dónde filmar con información dispersa: qué ofrece cada estado, qué incentivos hay, a quién llamar. La comisión necesitaba reunirlo en un solo lugar, verificable y en el idioma de quien lo consulta.</p>
+      <p data-es>En campo, el scouter necesita lo contrario: capturar rápido y entregar un expediente que producción pueda usar sin rehacerlo.</p>
+      <p data-en>A foreign production chooses where to shoot from scattered information: what each state offers, which incentives exist, who to call. The commission needed it in one place, verifiable, in the reader's own language.</p>
+      <p data-en>In the field the scout needs the opposite: capture fast and hand over a file production can use without redoing it.</p>
+    </div>
+    <div>
+      <h3 data-es>Lo que construí</h3><h3 data-en>What I built</h3>
+      <ul data-es>
+        <li>Sitio estático con ficha de cada estado, explorador por paisaje y mapa, incentivos, guía para filmar y directorio de instancias fílmicas.</li>
+        <li>Auditoría automática de datos: estados, municipios, fotografías y créditos se verifican con un solo comando.</li>
+        <li>Cada fotografía y video muestra su autor y su licencia; una página reúne todos los créditos.</li>
+        <li>MX Scouting para iOS: fotos y videos con sello de tiempo y GPS, plano satelital, y entrega en un ZIP con hoja de cálculo y reporte PDF membretado.</li>
+        <li>Directorio nacional de proveedores fílmicos dentro de la app, ordenado desde el estado de la locación.</li>
+      </ul>
+      <ul data-en>
+        <li>A static site with a page per state, a landscape explorer and map, incentives, a filming guide and a directory of film offices.</li>
+        <li>Automated data audits: states, municipalities, photographs and credits are checked with a single command.</li>
+        <li>Every photograph and video shows its author and licence; one page gathers all credits.</li>
+        <li>MX Scouting for iOS: timestamped, geotagged photos and video, a satellite plan, and delivery as a ZIP with a spreadsheet and a letterheaded PDF report.</li>
+        <li>A national directory of film suppliers inside the app, ordered from the location's own state.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-es>En cifras</h3><h3 data-en>In numbers</h3>
+      <div class="figs">
+        <div><b>32</b><span data-es>estados</span><span data-en>states</span></div>
+        <div><b>2 478</b><span data-es>municipios</span><span data-en>municipalities</span></div>
+        <div><b>128</b><span data-es>fotografías con crédito y licencia</span><span data-en>photographs with credit and licence</span></div>
+        <div><b>280</b><span data-es>proveedores en el directorio</span><span data-en>suppliers in the directory</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="tags rv"><span>React</span><span>Vite</span><span>TypeScript</span><span>Swift 6</span><span>iOS 17</span><span>Apple Maps</span><span>PDF · XLSX</span><span>i18n</span></div>
+</div></article>
+
+<article class="case" id="alebrije" style="--c:#f0b84a"><div class="wrap">
+  <div class="case-top rv">
+    <div>
+      <span class="num">03 · <span data-es>Encargo de Alebrije Producciones</span><span data-en>Commissioned by Alebrije Producciones</span></span>
+      <h2 class="x">Catálogo Alebrije</h2>
+      <p class="lead" data-es>El catálogo en línea de una productora con más de cien títulos: cada película con su cartel, su ficha y sus derechos disponibles, lista para un comprador internacional.</p>
+      <p class="lead" data-en>The online catalogue of a production company with over a hundred titles: every film with its poster, credits sheet and available rights, ready for an international buyer.</p>
+    </div>
+    <dl class="facts">
+      <div><dt data-es>Rol</dt><dt data-en>Role</dt><dd data-es>Diseño y desarrollo</dd><dd data-en>Design and engineering</dd></div>
+      <div><dt data-es>Entregables</dt><dt data-en>Deliverables</dt><dd data-es>Sitio · dos modalidades WordPress</dd><dd data-en>Site · two WordPress modes</dd></div>
+      <div><dt data-es>Idiomas</dt><dt data-en>Languages</dt><dd>ES · EN · FR · IT</dd></div>
+      <div><dt data-es>Año</dt><dt data-en>Year</dt><dd>2026</dd></div>
+    </dl>
+  </div>
+  <div class="media g-2 rv">
+    <figure class="shot"><img src="assets/alebrije-fichas.jpg" width="1600" height="1590" loading="lazy" alt="Fichas de película del catálogo Alebrije en cuatro idiomas"><figcaption data-es>Fichas en español, inglés, francés e italiano</figcaption><figcaption data-en>Film sheets in Spanish, English, French and Italian</figcaption></figure>
+    <figure class="shot"><img src="assets/alebrije-hoja.jpg" width="1400" height="2333" loading="lazy" alt="Hoja de contacto con las fichas del catálogo"><figcaption data-es>Revisión completa de las fichas</figcaption><figcaption data-en>Full review of the film sheets</figcaption></figure>
+  </div>
+  <div class="cols rv">
+    <div>
+      <h3 data-es>El reto</h3><h3 data-en>The challenge</h3>
+      <p data-es>El catálogo vivía en un PDF. Un comprador no podía buscar, filtrar por año ni ver un video, y cada actualización significaba rehacer el documento.</p>
+      <p data-es>Había que convertirlo en un sitio que la productora pudiera publicar en su propio WordPress.</p>
+      <p data-en>The catalogue lived in a PDF. A buyer couldn't search, filter by year or watch a video, and every update meant rebuilding the document.</p>
+      <p data-en>It had to become a site the company could publish on its own WordPress.</p>
+    </div>
+    <div>
+      <h3 data-es>Lo que construí</h3><h3 data-en>What I built</h3>
+      <ul data-es>
+        <li>Catálogo navegable por año y título, con galería, ficha técnica, sinopsis y derechos por territorio.</li>
+        <li>Fichas generadas a partir de una sola fuente de datos, en cuatro idiomas, con revisión visual de todas.</li>
+        <li>Entrega en dos modalidades para WordPress, con documentación de despliegue.</li>
+        <li>Plan de publicación en los dominios de la productora, con redirecciones permanentes y sitio de respaldo durante la migración.</li>
+      </ul>
+      <ul data-en>
+        <li>A catalogue browsable by year and title, with gallery, credits, synopsis and rights by territory.</li>
+        <li>Film sheets generated from a single data source, in four languages, with a visual review of every one.</li>
+        <li>Delivered in two WordPress modes, with deployment documentation.</li>
+        <li>A publishing plan for the company's domains, with permanent redirects and a fallback site during migration.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-es>En cifras</h3><h3 data-en>In numbers</h3>
+      <div class="figs">
+        <div><b>110</b><span data-es>películas</span><span data-en>films</span></div>
+        <div><b>110</b><span data-es>carteles y fichas</span><span data-en>posters and sheets</span></div>
+        <div><b>103</b><span data-es>videos</span><span data-en>videos</span></div>
+        <div><b>4</b><span data-es>idiomas</span><span data-en>languages</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="tags rv"><span>JavaScript</span><span>HTML · CSS</span><span>WordPress</span><span>i18n</span></div>
+</div></article>
+
+<article class="case" id="ecale" style="--c:#7fc7c8"><div class="wrap">
+  <div class="case-top rv">
+    <div>
+      <span class="num">04 · <span data-es>Encargo de Alebrije Producciones · El Cine a la Escuela</span><span data-en>Commissioned by Alebrije Producciones · El Cine a la Escuela</span></span>
+      <h2 class="x">ECALE</h2>
+      <p class="lead" data-es>Una aplicación para que un docente encuentre la película adecuada para su clase: por grado, por eje formativo y por tema, con la guía para trabajarla.</p>
+      <p class="lead" data-en>An app that lets a teacher find the right film for a lesson: by grade, by learning axis and by theme, with the guide for working with it.</p>
+    </div>
+    <dl class="facts">
+      <div><dt data-es>Rol</dt><dt data-en>Role</dt><dd data-es>Diseño y desarrollo</dd><dd data-en>Design and engineering</dd></div>
+      <div><dt data-es>Plataformas</dt><dt data-en>Platforms</dt><dd>macOS · Web</dd></div>
+      <div><dt data-es>Usuarios</dt><dt data-en>Users</dt><dd data-es>Docentes y administradores</dd><dd data-en>Teachers and administrators</dd></div>
+      <div><dt data-es>Año</dt><dt data-en>Year</dt><dd>2026</dd></div>
+    </dl>
+  </div>
+  <div class="media g-2 rv">
+    <figure class="shot"><img src="assets/ecale-grados.jpg" width="1280" height="932" loading="lazy" alt="ECALE: selección de grado"><figcaption data-es>De primaria a universidad</figcaption><figcaption data-en>From primary school to university</figcaption></figure>
+    <figure class="shot"><img src="assets/ecale-ejes.jpg" width="1280" height="992" loading="lazy" alt="ECALE: ejes formativos de un grado"><figcaption data-es>Ejes formativos de un grado</figcaption><figcaption data-en>Learning axes for a grade</figcaption></figure>
+  </div>
+  <div class="cols rv">
+    <div>
+      <h3 data-es>El reto</h3><h3 data-en>The challenge</h3>
+      <p data-es>El programa tiene películas, manuales y antologías, pero el docente debía cruzarlos por su cuenta para preparar una sesión. Y una película solo puede proyectarse cuando existe autorización para uso educativo.</p>
+      <p data-en>The programme has films, manuals and anthologies, but teachers had to cross-reference them on their own to prepare a session. And a film can only be shown where educational use has been cleared.</p>
+    </div>
+    <div>
+      <h3 data-es>Lo que construí</h3><h3 data-en>What I built</h3>
+      <ul data-es>
+        <li>Aplicación local de macOS con backend propio: el docente navega por grado, eje, temática y película.</li>
+        <li>Fichas de película con enfoque de mediación, temas y recursos didácticos.</li>
+        <li>Panel de administración para dar de alta docentes y agregar únicamente los videos autorizados.</li>
+        <li>Versión web de consulta, de solo lectura y sin datos de usuarios.</li>
+        <li>Códigos QR impresos que abren cada película.</li>
+      </ul>
+      <ul data-en>
+        <li>A local macOS app with its own backend: teachers browse by grade, axis, theme and film.</li>
+        <li>Film sheets with the teaching approach, themes and classroom resources.</li>
+        <li>An admin panel to enrol teachers and add only the cleared videos.</li>
+        <li>A read-only web version for browsing, with no user data.</li>
+        <li>Printed QR codes that open each film.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-es>En cifras</h3><h3 data-en>In numbers</h3>
+      <div class="figs">
+        <div><b>35</b><span data-es>películas</span><span data-en>films</span></div>
+        <div><b>25</b><span data-es>grados, de primaria a universidad</span><span data-en>grades, primary to university</span></div>
+        <div><b>44</b><span data-es>temáticas</span><span data-en>themes</span></div>
+        <div><b>1 519</b><span data-es>rutas con cuaderno generado</span><span data-en>routes with a generated workbook</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="tags rv"><span>Swift</span><span>Python</span><span>JavaScript</span><span>macOS</span></div>
+</div></article>
+
+<section class="sec" id="metodo" style="padding-top:140px"><div class="wrap">
+  <div class="sec-h"><h2 class="x"><span data-es>Cómo trabajo</span><span data-en>How I work</span></h2><span class="kicker"><span data-es>Método</span><span data-en>Method</span></span></div>
+  <div class="grid4 rv">
+    <div><span class="k">01</span><h3 data-es>Verifico antes de afirmar</h3><h3 data-en>I verify before I claim</h3><p data-es>Cada entrega dice qué se probó y qué no. Las cifras de un producto salen de una auditoría, no de la memoria.</p><p data-en>Every delivery states what was tested and what wasn't. A product's numbers come from an audit, not from memory.</p></div>
+    <div><span class="k">02</span><h3 data-es>La entrega es parte del producto</h3><h3 data-en>Shipping is part of the product</h3><p data-es>Firma, notarización, instalación y despliegue se diseñan igual que la interfaz: con pasos, compuertas y evidencia.</p><p data-en>Signing, notarization, install and deployment are designed like the interface: with steps, gates and evidence.</p></div>
+    <div><span class="k">03</span><h3 data-es>La IA corre donde está el dato</h3><h3 data-en>AI runs where the data lives</h3><p data-es>Modelos locales cuando el material es sensible. Un guion no sale del equipo de su dueño.</p><p data-en>Local models when the material is sensitive. A screenplay never leaves its owner's machine.</p></div>
+    <div><span class="k">04</span><h3 data-es>Varios idiomas desde el primer día</h3><h3 data-en>Multilingual from day one</h3><p data-es>De cuatro a diez idiomas por producto, con textos y documentos adaptados a cada país.</p><p data-en>Four to ten languages per product, with copy and documents adapted to each country.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="capacidades"><div class="wrap">
+  <div class="sec-h"><h2 class="x"><span data-es>Capacidades</span><span data-en>Skills</span></h2><span class="kicker"><span data-es>Con qué trabajo</span><span data-en>What I work with</span></span></div>
+  <div class="skills rv">
+    <div><h3 data-es>Imagen</h3><h3 data-en>Image</h3><ul>
+      <li data-es>Dirección de fotografía</li><li data-en>Cinematography</li>
+      <li data-es>Montaje y etalonaje</li><li data-en>Editing and colour grading</li>
+      <li>DaVinci Resolve · Premiere</li>
+      <li data-es>Generación con Veo, Pixomi y Kling</li><li data-en>Generation with Veo, Pixomi and Kling</li>
+      <li data-es>Prompts por plano y continuidad</li><li data-en>Shot-level prompts and continuity</li></ul></div>
+    <div><h3 data-es>Producto y diseño</h3><h3 data-en>Product and design</h3><ul>
+      <li data-es>Diseño de interfaz</li><li data-en>Interface design</li>
+      <li data-es>Identidad de producto</li><li data-en>Product identity</li>
+      <li data-es>Piezas de lanzamiento en video</li><li data-en>Launch films</li>
+      <li data-es>Internacionalización</li><li data-en>Internationalisation</li></ul></div>
+    <div><h3 data-es>Desarrollo</h3><h3 data-en>Engineering</h3><ul>
+      <li>Python</li><li>Swift</li><li>TypeScript · React · Vite</li><li>JavaScript · HTML · CSS</li><li>SQLite</li></ul></div>
+    <div><h3 data-es>Inteligencia artificial</h3><h3 data-en>Artificial intelligence</h3><ul>
+      <li data-es>Modelos locales con Ollama</li><li data-en>Local models with Ollama</li>
+      <li data-es>MLX en dispositivos Apple</li><li data-en>MLX on Apple devices</li>
+      <li data-es>Redes propias de clasificación</li><li data-en>Custom classification networks</li>
+      <li data-es>Evaluación en modo sombra</li><li data-en>Shadow-mode evaluation</li></ul></div>
+    <div><h3 data-es>Entrega</h3><h3 data-en>Delivery</h3><ul>
+      <li data-es>Firma y notarización de Apple</li><li data-en>Apple signing and notarization</li>
+      <li>App Store</li>
+      <li>WordPress</li>
+      <li data-es>Auditorías de datos y de paridad</li><li data-en>Data and parity audits</li>
+      <li>Git · GitHub</li></ul></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+  <div class="kicker"><span data-es>Contacto</span><span data-en>Contact</span></div>
+  <h2 class="x"><span data-es>Hablemos de lo que quieres rodar o construir.</span><span data-en>Let's talk about what you want to shoot or build.</span></h2>
+  <div class="clinks">
+    <a href="mailto:fdelcampodp@me.com"><small data-es>Correo</small><small data-en>Email</small><b>fdelcampodp@me.com</b></a>
+    <a href="tel:+34662069945"><small data-es>Teléfono</small><small data-en>Phone</small><b>+34 662 069 945</b></a>
+    <a href="https://www.imdb.com/name/nm2021040/"><small>IMDb</small><b>nm2021040 ↗</b></a>
+    <a href="https://ftna.es"><small>FTNA</small><b>ftna.es ↗</b></a>
+    <a href="https://github.com/fdelcampodp-afk"><small>GitHub</small><b>fdelcampodp-afk ↗</b></a>
+    <div><small data-es>Ubicación</small><small data-en>Location</small><b>Sant Boi de Llobregat, Barcelona</b></div>
+  </div>
+  <p style="margin-top:34px" data-es>El código de los proyectos pertenece a sus clientes o es privado. Puedo recorrer cualquiera de ellos en detalle en una conversación.</p>
+  <p style="margin-top:34px" data-en>The code for these projects belongs to their clients or is private. I'm glad to walk through any of them in detail in conversation.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Fernando del Campo Lozano</span>
+  <span data-es>Tipografía Archivo (SIL OFL). Las marcas y carteles mostrados pertenecen a sus titulares.</span>
+  <span data-en>Typeface: Archivo (SIL OFL). Brands and posters shown belong to their owners.</span>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></div>
+
+<script>
+(function(){
+  var h=document.documentElement,b=document.getElementById('lang');
+  function set(l){h.lang=l;b.textContent=l==='es'?'EN':'ES';try{localStorage.setItem('lang',l)}catch(e){}}
+  var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+  var q=(location.search.match(/[?&]lang=(es|en)/)||[])[1];
+  set(q||s||((navigator.language||'es').slice(0,2)==='es'?'es':'en'));
+  b.addEventListener('click',function(){set(h.lang==='es'?'en':'es')});
+
+  var lb=document.getElementById('lb'),li=lb.querySelector('img');
+  function close(){lb.classList.remove('on');li.removeAttribute('src')}
+  document.querySelectorAll('.shot:not(.logo-card)').forEach(function(f){
+    f.tabIndex=0;
+    function open(){var i=f.querySelector('img');li.src=i.currentSrc||i.src;li.alt=i.alt;lb.classList.add('on')}
+    f.addEventListener('click',open);
+    f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+  });
+  lb.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
+  els.forEach(function(e){io.observe(e)});
+  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},2500);
+})();
+</script>
+</body>
+</html>

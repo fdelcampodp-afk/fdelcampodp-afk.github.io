@@ -17,7 +17,7 @@ El estudio que fundé para llevar tecnología propia al trabajo de producción: 
 | | Proyecto | Qué es | Plataformas |
 | --- | --- | --- | --- |
 | 01 | **Suite FTNA** | Suite que lee el guion y entrega los documentos de producción, con IA local | macOS · Web · iOS |
-| 02 | **Shoot in México** | Encargo de la Comisión Mexicana de Filmaciones: sitio y app de scouting de locaciones | Web · iOS |
+| 02 | **Shoot in México** | Encargo de la Comisión Mexicana de Filmaciones: sitio web, aplicación móvil y MX Scouting, la app de scouting de locaciones | Web · iOS |
 | 03 | **Catálogo Alebrije** | Encargo de Alebrije Producciones: catálogo en línea de 110 películas en cuatro idiomas | Web · WordPress |
 | 04 | **ECALE** | Encargo de Alebrije Producciones: aplicación para que un docente encuentre la película adecuada para su clase | macOS · Web |
 
